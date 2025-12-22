@@ -11,7 +11,7 @@ int main(){
     student s;
     
     s.rollNo= 11;
-    s.name= "myra";
+    s.name= "Rohini";
 
     cout<<"Roll Number:"<<s.rollNo<<endl;
     cout<<"Name:"<<s.name<<endl;
